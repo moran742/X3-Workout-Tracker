@@ -83,6 +83,9 @@ export const BAND_MAP: Record<BandId, BandSpec> = X3_BANDS.reduce(
   {} as Record<BandId, BandSpec>
 );
 
+const assetUrl = (relativePath: string) =>
+  `${import.meta.env.BASE_URL}${relativePath.replace(/^\/+/, '')}`;
+
 export const X3_EXERCISES: ExerciseSpec[] = [
   // PUSH DAY
   {
@@ -93,7 +96,7 @@ export const X3_EXERCISES: ExerciseSpec[] = [
     primaryMuscles: 'Chest · Front Delts · Triceps',
     setupLabel: 'Doubled band behind upper back',
     bandConfig: 'behind-back',
-    imagePath: '/src/assets/images/x3_chest_press_1797640346087.jpg',
+    imagePath: assetUrl('src/assets/images/x3_chest_press_1797640346087.jpg'),
     targetRepsHint: '15–40 slow controlled reps + partials',
     setupSummary:
       'Hook the doubled band onto the X3 bar, step through so the band rests securely behind your upper back and rear deltoids (below the neck), and grip the bar at chest height.',
@@ -111,7 +114,7 @@ export const X3_EXERCISES: ExerciseSpec[] = [
     primaryMuscles: 'Triceps',
     setupLabel: 'Band behind shoulders · Narrow grip',
     bandConfig: 'behind-back',
-    imagePath: '/src/assets/images/x3_tricep_press_1797640347023.jpg',
+    imagePath: assetUrl('src/assets/images/x3_tricep_press_1797640347023.jpg'),
     targetRepsHint: '15–40 controlled reps + partials',
     setupSummary:
       'Loop the band over your shoulders behind your upper back, grip the bar with hands narrower than shoulder width, and pin your upper arms to your ribcage.',
@@ -129,7 +132,7 @@ export const X3_EXERCISES: ExerciseSpec[] = [
     primaryMuscles: 'Shoulders · Triceps · Upper Chest',
     setupLabel: 'Ground plate · Single loop',
     bandConfig: 'ground-plate',
-    imagePath: '/src/assets/images/x3_overhead_press_1797640348464.jpg',
+    imagePath: assetUrl('src/assets/images/x3_overhead_press_1797640348464.jpg'),
     targetRepsHint: '15–40 reps (typically lighter band)',
     setupSummary:
       'Place a single-loop band under the ground plate, stand centered with feet shoulder-width apart, and rack the bar across your upper chest and clavicles.',
@@ -147,7 +150,7 @@ export const X3_EXERCISES: ExerciseSpec[] = [
     primaryMuscles: 'Quadriceps · Glutes · Core',
     setupLabel: 'Ground plate · Front shoulder rack',
     bandConfig: 'ground-plate',
-    imagePath: '/src/assets/images/x3_front_squat_1797640349367.jpg',
+    imagePath: assetUrl('src/assets/images/x3_front_squat_1797640349367.jpg'),
     targetRepsHint: '15–40 deep reps + diminishing partials',
     setupSummary:
       'Anchor the band beneath the ground plate, stand hip-to-shoulder width apart, and rest the X3 bar across your front deltoids with arms crossed securely over the bar.',
@@ -167,7 +170,7 @@ export const X3_EXERCISES: ExerciseSpec[] = [
     primaryMuscles: 'Hamstrings · Glutes · Lower Back',
     setupLabel: 'Ground plate · Doubled band',
     bandConfig: 'ground-plate',
-    imagePath: '/src/assets/images/x3_deadlift_1797640349104.jpg',
+    imagePath: assetUrl('src/assets/images/x3_deadlift_1797640349104.jpg'),
     targetRepsHint: '15–40 reps (heaviest band tier)',
     setupSummary:
       'Double the band under the ground plate so there is firm tension near the bottom, stand hip-width apart, and grip the bar overhand with arms straight.',
@@ -185,7 +188,7 @@ export const X3_EXERCISES: ExerciseSpec[] = [
     primaryMuscles: 'Lats · Mid-Back · Rear Delts',
     setupLabel: 'Ground plate · 45° hip hinge',
     bandConfig: 'ground-plate',
-    imagePath: '/src/assets/images/x3_bent_row_1797640350473.jpg',
+    imagePath: assetUrl('src/assets/images/x3_bent_row_1797640350473.jpg'),
     targetRepsHint: '15–40 reps + top partials',
     setupSummary:
       'Stand centered on the ground plate with the band anchored underneath, hinge forward roughly 45 degrees at the hips with soft knees, and grip the bar shoulder-width.',
