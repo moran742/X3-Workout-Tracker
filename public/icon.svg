@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#111318" />
+  <rect x="76" y="138" width="360" height="28" rx="14" fill="#CBD5E1" />
+  <rect x="92" y="130" width="24" height="44" rx="8" fill="#EA580C" />
+  <rect x="396" y="130" width="24" height="44" rx="8" fill="#EA580C" />
+  <path d="M104 174 L104 372 L408 372 L408 174" fill="none" stroke="#EA580C" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="86" y="356" width="340" height="28" rx="10" fill="#334155" />
+  <text x="256" y="302" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="132" letter-spacing="-4" fill="#FFFFFF">X3</text>
+</svg>

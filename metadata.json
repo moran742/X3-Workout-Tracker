@@ -1,0 +1,6 @@
+{
+  "name": "X3 Bar Workout Tracker",
+  "description": "Track Push and Pull workouts, band colors, reps, day locking, exercise form guides, and strength progress over time with the X3 Bar variable resistance system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
